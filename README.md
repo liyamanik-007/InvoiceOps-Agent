@@ -26,4 +26,3 @@ The uploaded older backup uses Gemini 3.6 Flash; replace it with the newer actua
 - **Ruthvik V — System Architecture & Guardrails:** Architecture analysis, workflow documentation, validation logic review, guardrail checks, missing-field handling, error recovery analysis and technical report preparation.
 - **C Harikrishna — System Validation & Deployment:** End-to-end verification, PDF/CSV processing checks, output validation, API failure and rate-limit analysis, reproducibility checks, demo recording and final packaging.
 
-Liya completed the implementation and documented testing. Other assignments must be confirmed as completed before submission.
