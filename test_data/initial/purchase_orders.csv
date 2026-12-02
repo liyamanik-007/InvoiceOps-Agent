@@ -1,0 +1,3 @@
+po_number,vendor,item,quantity,unit_price,total,currency
+PO-001,Demo Office Supplies,Notebook,5,100,500,INR
+PO-002,Demo Office Supplies,Notebook,3,100,300,INR

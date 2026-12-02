@@ -1,0 +1,9 @@
+
+.DS_Store
+.env
+.env.*
+*.mov
+*.mp4
+*.zip
+*.numbers
+node_modules/

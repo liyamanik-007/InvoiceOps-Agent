@@ -1,0 +1,9 @@
+file,invoice_number,expected_status,expected_reasons
+01_clean.pdf,INV-101,500,RECONCILED
+02_quantity.pdf,INV-102,400,EXCEPTION
+03_price.pdf,INV-103,600,EXCEPTION
+04_duplicate_a.pdf,INV-104,500,EXCEPTION
+05_duplicate_b.pdf,INV-104,500,EXCEPTION
+06_missing_po.pdf,INV-105,500,EXCEPTION
+07_missing_date.pdf,INV-106,500,EXCEPTION
+08_bad_total.pdf,INV-107,550,EXCEPTION
